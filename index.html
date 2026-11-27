@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shree Karni Auto Print</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">SK</div><div><b>SHREE KARNI</b><small>AUTO PRINT</small></div></div><span class="tag">SMART PRINTING STUDIO</span></header>
+<main>
+<section class="hero"><p class="eyebrow">PHOTO • ID • PDF PRINTING</p><h1>AI ID Auto Arrange</h1><p class="sub">ID की फोटो अपलोड करें और प्रिंट के लिए साफ-सुथरा लेआउट तैयार करें।</p></section>
+<section class="panel">
+ <div class="section-head"><div><h2>1. ID फोटो अपलोड करें</h2><p>अलग-अलग फोटो या एक ही फोटो में Front + Back — दोनों तरीके उपलब्ध।</p></div></div>
+ <div class="tabs"><button class="tab active" data-mode="separate">अलग-अलग फोटो</button><button class="tab" data-mode="single">एक फोटो में दोनों साइड</button></div>
+ <div id="separate" class="upload-grid">
+  <label class="upload"><span class="upload-icon">＋</span><b>Front Side</b><small>आगे की फोटो चुनें</small><input id="frontInput" type="file" accept="image/*"></label>
+  <label class="upload"><span class="upload-icon">＋</span><b>Back Side</b><small>पीछे की फोटो चुनें</small><input id="backInput" type="file" accept="image/*"></label>
+ </div>
+ <div id="single" class="upload-grid hidden"><label class="upload wide"><span class="upload-icon">＋</span><b>Front + Back वाली एक फोटो</b><small>ऐसी फोटो चुनें जिसमें दोनों कार्ड साथ हों</small><input id="bothInput" type="file" accept="image/*"></label></div>
+ <div class="hint">नोट: एक फोटो वाले विकल्प में सिस्टम फोटो को बीच से दो हिस्सों में बाँटेगा। अगर कार्ड अलग जगह रखे हैं तो Crop से सही करें।</div>
+</section>
+<section class="panel">
+ <div class="section-head"><div><h2>2. Print Layout</h2><p>अपना पेपर साइज चुनें।</p></div></div>
+ <div class="controls"><label>Paper Size<select id="paper"><option value="a4">A4</option><option value="4x6">4 × 6 Inch</option><option value="id">ID Card Sheet</option><option value="pvc">PVC Card 98 × 54 mm</option></select></label><label>Copies<select id="copies"><option>1</option><option>2</option><option>4</option><option>6</option><option>8</option></select></label><label>Layout<select id="layout"><option value="both">Front + Back</option><option value="front">Front only</option><option value="back">Back only</option></select></label></div>
+ <div class="preview-wrap"><div class="preview-title"><b>Print Preview</b><span id="status">पहले फोटो अपलोड करें</span></div><div id="preview" class="sheet"><div class="empty">आपकी ID का Preview यहाँ दिखेगा</div></div></div>
+ <div class="actions"><button id="arrange" class="primary">✦ Auto Arrange</button><button id="print" class="secondary">Print करें</button></div>
+</section>
+<footer>Shree Karni Computer • Bhagat Singh Choraha, Dalot, Rajasthan<br><small>Local image processing — आपकी फोटो इसी ब्राउज़र में रहती है।</small></footer>
+</main><script src="app.js"></script>
+</body></html>
